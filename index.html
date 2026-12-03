@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>365 Recettes de Déjeuners en Blocs Congelés | Chef Luana</title>
+<meta name="description" content="Des blocs congelés préparés à l'avance pour des déjeuners faciles et économiques. Choisissez 365 recettes ou l'Édition Complète de 500 recettes.">
+<meta property="og:title" content="365 Recettes de Déjeuners en Blocs Congelés">
+<meta property="og:description" content="6 blocs congelés. 365 déjeuners différents.">
+<meta property="og:image" content="almocos-em-blocos-congelados/hero.webp">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids="" async="" defer=""></script>
+<style>
+:root{--green:#16a34a;--green-d:#15803d;--forest:#064e3b;--orange:#ea580c;--cream:#fff7ed;--ink:#1f2937;--muted:#4b5563}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,ui-sans-serif,system-ui,sans-serif;color:var(--ink);background:#fafaf9;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.topbar{position:sticky;top:0;z-index:40;background:var(--green);color:#fff;text-align:center;font-weight:800;font-size:12px;letter-spacing:.02em;padding:8px 10px;text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,64px);font-weight:900;line-height:1.08;letter-spacing:-.02em;text-transform:uppercase;background:linear-gradient(90deg,#ea580c,#b7791f 48%,#16a34a);-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center}
+h2{font-size:clamp(28px,5vw,44px);font-weight:900;color:var(--forest);text-align:center;line-height:1.15;letter-spacing:-.02em;margin-bottom:28px}
+.center{text-align:center}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:800;text-transform:uppercase;padding:18px 40px;border-radius:12px;box-shadow:0 10px 24px -8px rgba(22,163,74,.6);transition:transform .15s,background .15s;font-size:16px;letter-spacing:-.01em}
+.btn:hover{background:var(--green-d);transform:translateY(-2px)}
+.btn.sm{padding:14px 26px;font-size:15px}
+/* hero */
+.hero{background:#fff;padding:48px 0 40px;text-align:center}
+.hero .sub{font-weight:600;font-size:17px;margin:14px 0 16px}
+.hero .heroimg{max-width:600px;margin:0 auto;border-radius:22px;box-shadow:0 20px 50px -20px rgba(0,0,0,.35);overflow:hidden}
+.hero .lead{max-width:560px;margin:18px auto 0;font-weight:500;font-size:15px;line-height:1.55}
+.was{font-size:14px;font-weight:600;margin-top:20px}
+.was s{color:#dc2626;font-weight:700}
+.price{font-size:46px;font-weight:900;color:var(--green);line-height:1.1;margin-bottom:20px}
+.trust{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-size:11px;font-weight:600;margin-top:22px}
+/* benefits */
+.benefits{background:#f5f5f4}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}
+.card{background:#fff;border-radius:14px;box-shadow:0 4px 18px -8px rgba(0,0,0,.18);padding:22px 14px;text-align:center}
+.card .ic{font-size:22px;margin-bottom:10px}
+.card p{font-size:12px;font-weight:600;line-height:1.45}
+/* recipes */
+.recipes{background:#dcece0}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:600px;margin:0 auto}
+.rcard{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px -10px rgba(0,0,0,.3);border:0;cursor:zoom-in;text-align:center;font-family:inherit;padding:0}
+.rcard img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.rcard h3{font-size:12.5px;font-weight:800;color:var(--forest);text-transform:uppercase;padding:14px 14px 6px;line-height:1.3}
+.rcard p{font-size:11.5px;color:var(--muted);padding:0 14px 16px;line-height:1.45}
+/* collection */
+.collection{background:#fff}
+.collection h2{color:var(--green)}
+.colimg{max-width:800px;margin:0 auto 30px;border-radius:18px;box-shadow:0 10px 30px -12px rgba(0,0,0,.25);overflow:hidden}
+/* for you */
+.foryou{background:#fff;border-top:1px solid #f0f0ef}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:800px;margin:0 auto}
+.check{display:flex;gap:10px;align-items:center;background:#f0fdf4;border:1px solid #dcfce7;border-radius:10px;padding:14px;font-size:11.5px;font-weight:600;line-height:1.4}
+.check span{flex:0 0 22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:900}
+/* bonuses */
+.bonuses{background:var(--cream)}
+.pill{display:inline-block;font-size:10px;font-weight:800;color:var(--orange);text-transform:uppercase;margin-bottom:10px}
+.bonuses h2 em{display:block;font-style:normal;color:var(--orange)}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.bcard{background:#fff;border-radius:16px;box-shadow:0 6px 24px -12px rgba(0,0,0,.25);padding:18px;display:flex;gap:16px;align-items:center}
+.bcard img{width:100px;flex:0 0 100px}
+.bcard .tag{display:inline-block;background:var(--orange);color:#fff;font-size:9px;font-weight:800;padding:3px 8px;border-radius:99px;text-transform:uppercase}
+.bcard h3{font-size:16px;font-weight:800;color:var(--forest);margin:6px 0;line-height:1.25}
+.bcard p{font-size:11.5px;color:var(--muted);line-height:1.45;margin-bottom:10px}
+.bcard .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bcard s{color:#dc2626;font-weight:700;font-size:12px}
+.bcard .free{background:#dcfce7;color:var(--green-d);font-size:9.5px;font-weight:800;padding:4px 8px;border-radius:99px;text-transform:uppercase}
+.bcard.last{grid-column:1/-1;max-width:440px;margin:0 auto}
+.allbonus{text-align:center;font-weight:800;color:var(--forest);font-size:13px;margin-top:20px;text-transform:uppercase}
+/* offers */
+.offers{background:#2f6b4f;color:#fff}
+.offers h2{color:#fff;text-transform:uppercase;margin-bottom:8px}
+.offers .note{text-align:center;font-size:13px;margin-bottom:34px;opacity:.9}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.plan{background:#fff;color:var(--ink);border-radius:18px;padding:22px;display:flex;flex-direction:column;position:relative;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);border-top:6px solid var(--orange)}
+.plan.full{border-top-color:var(--green)}
+.plan .ribbon{position:absolute;top:-10px;right:14px;background:#dc2626;color:#fff;font-size:9.5px;font-weight:800;padding:4px 10px;border-radius:99px;text-transform:uppercase}
+.plan .badge{align-self:center;background:#ffedd5;color:var(--orange);font-size:10px;font-weight:800;padding:4px 12px;border-radius:99px;text-transform:uppercase;margin-bottom:10px}
+.plan h3{text-align:center;color:var(--orange);font-size:21px;font-weight:900;line-height:1.2;margin-bottom:16px}
+.plan ul{list-style:none;font-size:12px;font-weight:600}
+.plan li{padding:5px 0 5px 22px;position:relative}
+.plan li:before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:900}
+.plan .extras{background:var(--cream);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:11.5px}
+.plan .extras b{color:var(--orange);display:block;margin-bottom:6px}
+.plan .extras div{padding:3px 0}
+.plan .bottom{margin-top:auto;padding-top:22px;text-align:center}
+.plan .price{margin-bottom:14px}
+.plan .btn{display:block}
+.plan small{display:block;font-size:10px;color:var(--muted);margin-top:10px}
+/* access */
+.accessbox{max-width:600px;margin:0 auto;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:18px 26px;display:flex;gap:16px;align-items:center}
+.accessbox .ic{font-size:30px}
+.accessbox h3{color:var(--forest);font-weight:800;font-size:17px}
+.accessbox p{font-size:12px;color:var(--muted)}
+/* testimonials */
+.testi{background:#fff;padding-top:10px}
+.testi .note{text-align:center;font-size:12px;color:var(--muted);margin:-18px 0 18px}
+.carousel{position:relative;max-width:420px;margin:0 auto}
+.track{overflow:hidden;border-radius:10px}
+.slides{display:flex;transition:transform .4s ease}
+.slides button{flex:0 0 100%;border:0;background:none;padding:0;cursor:zoom-in}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;border:0;font-size:20px;font-weight:700;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.nav.prev{left:-56px}.nav.next{right:-56px}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:14px}
+.dots button{width:8px;height:8px;border-radius:50%;border:0;background:#d1d5db;cursor:pointer}
+.dots button.on{background:var(--green)}
+/* guarantee */
+.guarantee{background:var(--cream)}
+.gbox{display:flex;gap:34px;align-items:center;justify-content:center;max-width:760px;margin:0 auto}
+.gbox img{width:200px;flex:0 0 200px}
+.gbox .pill{color:var(--orange)}
+.gbox h3{font-size:24px;font-weight:900;color:var(--forest);margin-bottom:8px}
+.gbox p{font-size:13px;color:var(--muted);line-height:1.55;margin-bottom:20px}
+/* how */
+.how{background:#fff}
+.how .note{text-align:center;font-size:13px;color:var(--muted);margin:-18px 0 26px}
+.how .card h4{font-size:13px;font-weight:800;color:var(--forest);margin-bottom:4px}
+.how .card p{font-weight:400;color:var(--muted);font-size:11px}
+/* faq */
+.faq{background:var(--cream)}
+.faq .pill{display:block;width:max-content;margin:0 auto 8px;background:#dcfce7;color:var(--green-d);padding:3px 10px;border-radius:99px}
+.qa{max-width:520px;margin:0 auto 26px}
+.q{background:#fff;border-radius:10px;box-shadow:0 2px 10px -4px rgba(0,0,0,.15);margin-bottom:10px;overflow:hidden}
+.q button{width:100%;text-align:left;border:0;background:none;padding:16px;font-family:inherit;font-size:12.5px;font-weight:800;color:var(--forest);display:flex;justify-content:space-between;gap:10px;cursor:pointer}
+.q button span{color:var(--orange);font-size:16px;line-height:1}
+.q .a{display:none;padding:0 16px 16px;font-size:12px;color:var(--muted);line-height:1.55}
+.q.open .a{display:block}
+footer{background:var(--forest);color:#fff;text-align:center;padding:24px 10px;font-size:11px}
+footer b{display:block;color:#fde68a;margin-bottom:4px;text-transform:uppercase}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}
+.lb img{max-width:min(920px,100%);max-height:88vh;border-radius:10px}
+.lb button{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer}
+@media(max-width:760px){
+ section{padding:44px 0}
+ .grid4{grid-template-columns:1fr 1fr}
+ .grid3{grid-template-columns:1fr}
+ .bgrid,.ogrid{grid-template-columns:1fr}
+ .bcard.last{max-width:none}
+ .gbox{flex-direction:column;text-align:center}
+ .gbox img{width:160px;flex-basis:auto}
+ .nav.prev{left:4px}.nav.next{right:4px}
+ .rgrid{gap:10px}
+ .trust{font-size:10px;gap:10px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">OFFRE SPÉCIALE DU JOUR · <span id="today"></span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>365 déjeuners congelés<br>faciles &amp; économiques</h1>
+    <p class="sub">6 blocs congelés. 365 déjeuners différents.</p>
+    <div class="heroimg"><img src="almocos-em-blocos-congelados/optimized/hero-w860.webp" srcset="almocos-em-blocos-congelados/optimized/hero-w480.webp 480w, almocos-em-blocos-congelados/optimized/hero-w860.webp 860w" sizes="(max-width:640px) 100vw, 600px" alt="Chef Luana avec le livre 365 déjeuners en blocs congelés" fetchpriority="high"></div>
+    <p class="lead">Préparez six blocs congelés polyvalents et combinez-les en 365 déjeuners pour une semaine plus variée.</p>
+    <p class="was">Avant <s>97,00 $</s>, maintenant</p>
+    <div class="price">5,90 $</div>
+    <a class="btn" href="#ofertas">JE VEUX LES 365 RECETTES</a>
+    <div class="trust"><span>📱 Accès numérique via Hotmart</span><span>🔒 Paiement sécurisé</span><span>🛡️ Garantie satisfait ou remboursé 30 jours</span></div>
+  </div>
+</header>
+
+<section class="benefits">
+  <div class="wrap">
+    <h2>Des déjeuners du quotidien plus simples</h2>
+    <div class="grid4">
+      <div class="card"><div class="ic">🧊</div><p>6 blocs de préparation polyvalents à congeler</p></div>
+      <div class="card"><div class="ic">🍽️</div><p>365 combinaisons de déjeuners différentes</p></div>
+      <div class="card"><div class="ic">🔄</div><p>Combinez librement pour un menu varié</p></div>
+      <div class="card"><div class="ic">🛒</div><p>Des courses plus simples à planifier</p></div>
+      <div class="card"><div class="ic">⏱️</div><p>Des déjeuners faciles pour les journées chargées</p></div>
+      <div class="card"><div class="ic">📖</div><p>Une méthode de combinaison simple</p></div>
+      <div class="card"><div class="ic">🌿</div><p>Du fait maison avec de la variété au quotidien</p></div>
+      <div class="card"><div class="ic">📱</div><p>Des recettes numériques sur votre téléphone</p></div>
+    </div>
+    <div class="center"><a class="btn sm" href="#ofertas">JE VEUX MES 365 RECETTES</a></div>
+  </div>
+</section>
+
+<section class="recipes">
+  <div class="wrap">
+    <h2>Un avant-goût des plats que vous pourrez préparer :</h2>
+    <div class="rgrid">
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-frango-cremoso-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-frango-cremoso-full-v3-w420.webp" alt="Poulet crémeux au riz et aux légumes"><h3>Poulet crémeux au riz et aux légumes</h3><p>Poulet crémeux, riz, carottes et brocoli pour un déjeuner fait maison.</p></button>
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-carne-panela-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-carne-panela-full-v3-w420.webp" alt="Bœuf effiloché et purée de pommes de terre"><h3>Bœuf effiloché et purée de pommes de terre</h3><p>Bœuf effiloché fondant servi avec une purée de pommes de terre onctueuse.</p></button>
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-carne-moida-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-carne-moida-full-v3-w420.webp" alt="Bœuf haché, riz et haricots"><h3>Bœuf haché, riz et haricots</h3><p>Bœuf haché en sauce avec riz et haricots pour un repas réconfortant.</p></button>
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-escondidinho-abobora-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-escondidinho-abobora-full-v3-w420.webp" alt="Gratin de poulet au potiron"><h3>Gratin de poulet au potiron</h3><p>Poulet effiloché sous une couche dorée de purée de potiron.</p></button>
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-frango-arroz-cremoso-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-frango-arroz-cremoso-full-v3-w420.webp" alt="Poulet en sauce, riz et légumes"><h3>Poulet en sauce, riz et légumes</h3><p>Poulet en sauce avec riz crémeux, carottes et brocoli.</p></button>
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-almondegas-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-almondegas-full-v3-w420.webp" alt="Boulettes, riz et purée"><h3>Boulettes de viande, riz et purée</h3><p>Boulettes en sauce avec riz et purée de pommes de terre onctueuse.</p></button>
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-carne-couve-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-carne-couve-full-v3-w420.webp" alt="Bœuf, riz, haricots et chou vert"><h3>Bœuf, riz, haricots et chou vert</h3><p>Bœuf effiloché avec riz, haricots et chou vert sauté.</p></button>
+      <button class="rcard" data-full="almocos-em-blocos-congelados/receita-frango-macarrao-full-v3.webp"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/receita-frango-macarrao-full-v3-w420.webp" alt="Poulet, pâtes crémeuses et légumes"><h3>Poulet, pâtes crémeuses et légumes</h3><p>Poulet, pâtes crémeuses et légumes pour varier au quotidien.</p></button>
+    </div>
+  </div>
+</section>
+
+<section class="collection">
+  <div class="wrap">
+    <h2>+ 357 autres recettes de déjeuners par la Chef Luana !</h2>
+    <div class="colimg"><img loading="lazy" src="almocos-em-blocos-congelados/colecao-365-almocos-app-v1.png" alt="La collection complète sur ordinateur, livre et téléphone, avec les bonus"></div>
+    <div class="center"><a class="btn sm" href="#ofertas">JE VEUX LES 365 RECETTES</a></div>
+  </div>
+</section>
+
+<section class="foryou">
+  <div class="wrap">
+    <h2>Ce livre est fait pour vous si vous :</h2>
+    <div class="grid3">
+      <div class="check"><span>✓</span>Voulez avoir l'essentiel du déjeuner prêt au congélateur.</div>
+      <div class="check"><span>✓</span>En avez assez de manger la même chose chaque semaine.</div>
+      <div class="check"><span>✓</span>Voulez de la variété sans tout cuisiner chaque jour.</div>
+      <div class="check"><span>✓</span>Cherchez un moyen plus simple de planifier courses et préparations.</div>
+      <div class="check"><span>✓</span>Aimez le fait maison mais avez un emploi du temps chargé.</div>
+      <div class="check"><span>✓</span>Voulez transformer quelques recettes de base en de nombreux repas.</div>
+    </div>
+  </div>
+</section>
+
+<section class="bonuses">
+  <div class="wrap">
+    <div class="center"><span class="pill">🎁 Extras spéciaux</span></div>
+    <h2>CHOISISSEZ L'ÉDITION COMPLÈTE POUR <em>+ 5 bonus exclusifs :</em></h2>
+    <div class="bgrid">
+      <div class="bcard"><img loading="lazy" src="almocos-em-blocos-congelados/bonus-planejador.webp" alt="Bonus 1"><div><span class="tag">Bonus 1</span><h3>Planificateur de 365 combinaisons</h3><p>Planifiez vos combinaisons de la semaine et trouvez de nouvelles façons d'utiliser chaque bloc.</p><div class="row"><s>14,90 $</s><span class="free">✓ Offert avec l'Édition Complète</span></div></div></div>
+      <div class="bcard"><img loading="lazy" src="almocos-em-blocos-congelados/bonus-compras.webp" alt="Bonus 2"><div><span class="tag">Bonus 2</span><h3>Liste de courses des 6 blocs</h3><p>Prévoyez les ingrédients nécessaires pour préparer vos six blocs polyvalents.</p><div class="row"><s>16,90 $</s><span class="free">✓ Offert avec l'Édition Complète</span></div></div></div>
+      <div class="bcard"><img loading="lazy" src="almocos-em-blocos-congelados/bonus-congelamento.webp" alt="Bonus 3"><div><span class="tag">Bonus 3</span><h3>Guide de congélation et décongélation</h3><p>Des conseils pratiques pour organiser vos blocs congelés et les utiliser au quotidien.</p><div class="row"><s>8,90 $</s><span class="free">✓ Offert avec l'Édition Complète</span></div></div></div>
+      <div class="bcard"><img loading="lazy" src="almocos-em-blocos-congelados/bonus-montagem.webp" alt="Bonus 4"><div><span class="tag">Bonus 4</span><h3>Carte des combinaisons de repas</h3><p>Découvrez comment combiner vos blocs pour des déjeuners variés toute la semaine.</p><div class="row"><s>12,90 $</s><span class="free">✓ Offert avec l'Édition Complète</span></div></div></div>
+      <div class="bcard last"><img loading="lazy" src="almocos-em-blocos-congelados/bonus-molhos.webp" alt="Bonus 5"><div><span class="tag">Bonus 5</span><h3>Sauces polyvalentes et touches finales</h3><p>Changez la saveur, la texture et la finition tout en utilisant les mêmes bases.</p><div class="row"><s>14,90 $</s><span class="free">✓ Offert avec l'Édition Complète</span></div></div></div>
+    </div>
+    <p class="allbonus">💚 Les cinq bonus sont inclus dans l'Édition Complète !</p>
+  </div>
+</section>
+
+<section class="offers" id="ofertas">
+  <div class="wrap">
+    <h2>Choisissez votre édition</h2>
+    <p class="note">Paiement unique · Accès numérique</p>
+    <div class="ogrid">
+      <div class="plan">
+        <span class="badge">⚡ Édition Basique</span>
+        <h3>365 Recettes de Déjeuners en Blocs Congelés</h3>
+        <ul>
+          <li>365 Recettes de Déjeuners en Blocs Congelés</li>
+          <li>Méthode de combinaison en 6 blocs</li>
+          <li>365 recettes pour varier vos déjeuners</li>
+          <li>Accès numérique via Hotmart</li>
+        </ul>
+        <div class="bottom">
+          <p class="was">Avant <s>97,00 $</s>, maintenant</p>
+          <div class="price">5,90 $</div>
+          <a class="btn" href="https://pay.hotmart.com/H108576016E?checkoutMode=10">ACHETER MAINTENANT</a>
+          <small>Paiement unique · Livre numérique · Garantie 30 jours</small>
+        </div>
+      </div>
+      <div class="plan full">
+        <span class="ribbon">Collection complète</span>
+        <span class="badge">🔥 Édition Complète</span>
+        <h3>500 Recettes de Déjeuners en Blocs Congelés + 5 Bonus</h3>
+        <ul>
+          <li>500 Recettes de Déjeuners en Blocs Congelés</li>
+          <li>Méthode de combinaison en 6 blocs</li>
+          <li>365 recettes + 135 recettes supplémentaires</li>
+          <li>Accès numérique via Hotmart</li>
+        </ul>
+        <div class="extras"><b>Bonus exclusifs !</b>
+          <div>🎁 Planificateur de 365 combinaisons</div>
+          <div>🎁 Liste de courses des 6 blocs</div>
+          <div>🎁 Guide de congélation et décongélation</div>
+          <div>🎁 Carte des combinaisons de repas</div>
+          <div>🎁 Sauces polyvalentes et touches finales</div>
+        </div>
+        <div class="bottom">
+          <p class="was">Avant <s>169,50 $</s>, maintenant</p>
+          <div class="price">10,90 $</div>
+          <a class="btn" href="https://pay.hotmart.com/W108576108D?checkoutMode=10">ACHETER MAINTENANT</a>
+          <small>Paiement unique · Livre numérique · Garantie 30 jours</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testi">
+  <div class="wrap">
+    <div class="accessbox" style="margin-bottom:44px"><div class="ic">📲</div><div><h3>Votre livre numérique, prêt à consulter</h3><p>Hotmart vous envoie vos instructions d'accès par e-mail après la confirmation du paiement.</p></div></div>
+    <h2>Messages des lectrices de la Chef Luana</h2>
+    <p class="note">Faites glisser pour lire chaque message.</p>
+    <div class="carousel">
+      <div class="track"><div class="slides" id="slides">
+        <button aria-label="Voir le message de Carla Souza"><img src="almocos-em-blocos-congelados/optimized/whatsapp-carla-w700.webp" alt="Message WhatsApp de Carla Souza"></button>
+        <button aria-label="Voir le message de Clarice Queiroz"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/whatsapp-clarice-w700.webp" alt="Message WhatsApp de Clarice Queiroz"></button>
+        <button aria-label="Voir le message d'Eduarda Santos"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/whatsapp-eduarda-w700.webp" alt="Message WhatsApp d'Eduarda Santos"></button>
+        <button aria-label="Voir le message de Vitória B32"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/whatsapp-vitoria-w700.webp" alt="Message WhatsApp de Vitória B32"></button>
+        <button aria-label="Voir le message de Stephanie Silva"><img loading="lazy" src="almocos-em-blocos-congelados/optimized/whatsapp-stephanie-w700.webp" alt="Message WhatsApp de Stephanie Silva"></button>
+      </div></div>
+      <button class="nav prev" aria-label="Précédent">‹</button>
+      <button class="nav next" aria-label="Suivant">›</button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+</section>
+
+<section class="guarantee">
+  <div class="wrap">
+    <div class="gbox">
+      <img loading="lazy" src="almocos-em-blocos-congelados/optimized/selo-garantia-30-dias-w320.webp" alt="Sceau de garantie 30 jours">
+      <div>
+        <span class="pill">🛡️ Achetez en toute confiance</span>
+        <h3>Garantie satisfait ou remboursé 30 jours</h3>
+        <p>Découvrez votre livre pendant 30 jours. S'il ne vous convient pas, demandez un remboursement pendant la période de garantie.</p>
+        <a class="btn sm" href="#ofertas">JE VEUX MON LIVRE DE RECETTES</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <h2>Comment vous recevez votre livre</h2>
+    <p class="note">Accès numérique après la confirmation du paiement ✨</p>
+    <div class="grid4">
+      <div class="card"><div class="ic">📱</div><h4>Sur votre téléphone</h4><p>Lisez où que vous soyez</p></div>
+      <div class="card"><div class="ic">💻</div><h4>Sur votre ordinateur</h4><p>Profitez d'un écran plus grand</p></div>
+      <div class="card"><div class="ic">💬</div><h4>Par e-mail</h4><p>Informations d'accès envoyées par Hotmart</p></div>
+      <div class="card"><div class="ic">⚡</div><h4>Accès numérique</h4><p>Après la confirmation du paiement</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <span class="pill">FAQ</span>
+    <h2>Questions fréquentes</h2>
+    <div class="qa">
+      <div class="q open"><button>Que sont les 6 blocs polyvalents ?<span>−</span></button><div class="a">Ce sont des composants de repas préparés, congelés en portions et combinés de différentes façons. Le livre explique comment les préparer et les utiliser.</div></div>
+      <div class="q"><button>Que contient chaque édition ?<span>+</span></button><div class="a">L'édition Basique contient 365 recettes de déjeuners. L'édition Complète en contient 500 au total, collection Basique incluse, ainsi que les cinq bonus listés.</div></div>
+      <div class="q"><button>Comment vais-je recevoir mon livre ?<span>+</span></button><div class="a">Après la confirmation du paiement, Hotmart vous envoie par e-mail vos instructions d'accès numérique.</div></div>
+      <div class="q"><button>Puis-je le lire sur mon téléphone ?<span>+</span></button><div class="a">Oui. Vous pouvez lire votre livre numérique sur téléphone, tablette ou ordinateur.</div></div>
+      <div class="q"><button>S'agit-il d'un livre physique ?<span>+</span></button><div class="a">Non. Le livre et les bonus sont numériques. Aucun livre imprimé n'est expédié.</div></div>
+      <div class="q"><button>Y a-t-il une garantie de remboursement ?<span>+</span></button><div class="a">Oui. Votre achat comprend une garantie satisfait ou remboursé de 30 jours.</div></div>
+    </div>
+    <div class="center"><a class="btn" href="#ofertas">CHOISIR MON ÉDITION</a></div>
+  </div>
+</section>
+
+<footer><b>365 Recettes de Déjeuners en Blocs Congelés</b>© <span id="yr"></span> Tous droits réservés.</footer>
+
+<div class="lb" id="lb"><button aria-label="Fermer">×</button><img alt=""></div>
+
+<script>
+(function(){
+  var d=new Date();
+  document.getElementById('today').textContent=d.toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'});
+  document.getElementById('yr').textContent=d.getFullYear();
+  // FAQ
+  document.querySelectorAll('.q button').forEach(function(b){b.addEventListener('click',function(){
+    var q=b.parentNode,open=q.classList.contains('open');
+    document.querySelectorAll('.q').forEach(function(x){x.classList.remove('open');x.querySelector('span').textContent='+';});
+    if(!open){q.classList.add('open');b.querySelector('span').textContent='−';}
+  });});
+  // Lightbox
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+  function show(src,alt){lbi.src=src;lbi.alt=alt||'';lb.classList.add('on');}
+  lb.addEventListener('click',function(e){if(e.target!==lbi)lb.classList.remove('on');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on');});
+  document.querySelectorAll('.rcard').forEach(function(c){c.addEventListener('click',function(){show(c.dataset.full,c.querySelector('h3').textContent);});});
+  // Carousel
+  var s=document.getElementById('slides'),n=s.children.length,i=0,dots=document.getElementById('dots');
+  for(var k=0;k<n;k++){var b=document.createElement('button');b.setAttribute('aria-label','Voir le message '+(k+1));(function(k){b.onclick=function(){go(k);};})(k);dots.appendChild(b);}
+  function go(k){i=(k+n)%n;s.style.transform='translateX(-'+(i*100)+'%)';[].forEach.call(dots.children,function(x,j){x.classList.toggle('on',j===i);});}
+  document.querySelector('.nav.prev').onclick=function(){go(i-1);};
+  document.querySelector('.nav.next').onclick=function(){go(i+1);};
+  [].forEach.call(s.children,function(b){b.addEventListener('click',function(){show(b.querySelector('img').src,b.querySelector('img').alt);});});
+  var x0=null;s.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  s.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null;});
+  go(0);
+})();
+</script>
+</body>
+</html>
